@@ -1,0 +1,21 @@
+"""Game configuration constants."""
+
+WINDOW_WIDTH = 640
+WINDOW_HEIGHT = 480
+GRID_SIZE = 20
+GRID_WIDTH = WINDOW_WIDTH // GRID_SIZE
+GRID_HEIGHT = WINDOW_HEIGHT // GRID_SIZE
+
+FPS = 10
+TICK_MS = 1000 // FPS
+
+# Colors (hex for tkinter)
+COLOR_BACKGROUND = "#0f0f19"
+COLOR_SNAKE_HEAD = "#50c878"
+COLOR_SNAKE_BODY = "#32a05a"
+COLOR_FOOD = "#dc4646"
+COLOR_FOOD_INNER = "#ffb4b4"
+COLOR_TEXT = "#e6e6e6"
+COLOR_GRID = "#1e1e2d"
+
+TITLE = "Snake Game"
