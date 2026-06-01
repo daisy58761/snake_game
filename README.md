@@ -1,3 +1,4 @@
+
 # Snake Game
 
 基于 Python 标准库 tkinter 的经典贪吃蛇游戏，无需安装第三方依赖。
@@ -48,3 +49,6 @@ python main.py
 ## 自定义配置
 
 可在 `config.py` 中修改窗口大小、网格尺寸、帧率和颜色等参数。
+
+# snake_game
+
